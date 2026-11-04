@@ -1,0 +1,183 @@
+<title>WTM Görüşme Soruları</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: A4 field card. Header band, wide left column for the 5 Nov meeting, right column for fair-floor segments, a "keep to yourself" strip at the foot. */
+:root{
+  --bg:#fbfaf8; --paper:#ffffff; --ink:#1d2127; --muted:#5e6670; --line:#d9dce1;
+  --navy:#1f3550; --gold:#9a7b3f; --wash:#f1f3f6; --warn:#8c2f2f; --warnwash:#f7eeee;
+  --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans",-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#13161a; --paper:#1a1e23; --ink:#e7e9ec; --muted:#a2a9b2; --line:#323840;
+  --navy:#9fb8d6; --gold:#d1b072; --wash:#20262d; --warn:#e39a9a; --warnwash:#2a1e1f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#13161a; --paper:#1a1e23; --ink:#e7e9ec; --muted:#a2a9b2; --line:#323840;
+  --navy:#9fb8d6; --gold:#d1b072; --wash:#20262d; --warn:#e39a9a; --warnwash:#2a1e1f; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:12.5px;line-height:1.38;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px}
+.sheet{max-width:1000px;margin:0 auto;background:var(--paper);border:1px solid var(--line);padding:22px 26px;display:flex;flex-direction:column;gap:14px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--navy);padding-bottom:8px}
+h1{font-family:var(--display);font-weight:600;font-size:27px;line-height:1;margin:0;color:var(--navy);text-wrap:balance}
+.meta{font-size:11px;color:var(--muted);text-align:right}
+.meta b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:1.08fr 1fr;gap:20px}
+.cols>*{min-width:0;display:flex;flex-direction:column;gap:11px}
+h2{font-family:var(--display);font-weight:600;font-size:18px;margin:0;color:var(--navy);line-height:1.1}
+h3{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:600;color:var(--gold);margin:0 0 3px}
+.kicker{font-size:11px;color:var(--muted);margin:2px 0 0}
+section{display:flex;flex-direction:column;gap:3px}
+ol,ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px}
+li{display:grid;grid-template-columns:24px 1fr;gap:4px}
+li .n{font-family:var(--mono);font-size:10.5px;color:var(--gold);padding-top:1px}
+ul.dot li{grid-template-columns:10px 1fr}
+ul.dot li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--muted);margin-top:7px}
+.tr{display:block;font-size:10.5px;color:var(--muted)}
+.must{background:var(--wash);padding:9px 11px;display:flex;flex-direction:column;gap:5px}
+.tips{font-size:11px;color:var(--muted);border-left:2px solid var(--gold);padding-left:9px}
+.tips b{color:var(--ink);font-weight:600}
+.keep{background:var(--warnwash);border:1px solid var(--line);padding:8px 12px}
+.keep h3{color:var(--warn)}
+.keep ul{display:grid;grid-template-columns:1fr 1fr;gap:3px 18px}
+.goal{font-size:11px;color:var(--muted)}
+.goal b{color:var(--ink)}
+@media (max-width:720px){.cols{grid-template-columns:1fr}.keep ul{grid-template-columns:1fr}.meta{text-align:left}.sheet{padding:16px}}
+@page{size:A4;margin:9mm}
+@media print{
+  :root{--bg:#fff;--paper:#fff;--ink:#111;--muted:#4b525a;--line:#ccc;--navy:#1f3550;--gold:#8a6a2f;--wash:#f1f3f6;--warn:#8c2f2f;--warnwash:#f7eeee;color-scheme:light}
+  body{padding:0;font-size:8.6pt;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{border:0;padding:0;max-width:none;gap:8px}
+  .cols{gap:13px}.cols>*{gap:7px}
+  h1{font-size:20pt}h2{font-size:12.5pt}h3{font-size:7.2pt}
+  .tr,.kicker,.tips,.goal,.meta{font-size:7.6pt}
+  li .n{font-size:7.4pt}
+  .must{padding:6px 8px;gap:3px}
+  .keep{padding:5px 9px}
+}
+</style>
+
+<div class="sheet">
+  <header>
+    <h1>WTM London · Görüşme Soruları</h1>
+    <div class="meta">Astra Privé · ExCeL, <b>3–5 Kasım 2026</b><br>Sorular İngilizce; gri satırlar cevabın bize ne söylediği</div>
+  </header>
+
+  <div class="cols">
+    <!-- LEFT: 5 Nov meeting -->
+    <div>
+      <div>
+        <h2>5 Kasım · Ms Huang</h2>
+        <p class="kicker">Amaç imza değil: satış kanalı, doğru muhatap ve tarihli bir pilot. Ardından ikinci toplantı.</p>
+      </div>
+
+      <div class="must">
+        <h3>A · Mutlaka sor (zaman daralırsa yalnızca bunlar)</h3>
+        <ol>
+          <li><span class="n">A1</span><span>Could you tell me a little about your role, and who looks after Türkiye day to day?<span class="tr">Karar verici mi, kapı açan mı?</span></span></li>
+          <li><span class="n">A2</span><span>How do you sell Türkiye today: through Chinese outbound agencies' stores, through your own buying, or through hotels' own stores?<span class="tr">Kanal A1 / A2 / B: ticari modelin omurgası</span></span></li>
+          <li><span class="n">A3</span><span>Can a licensed Turkish company supply you directly as a ground partner, or should we work through a Chinese outbound agency?<span class="tr">Doğrudan tedarikçi mi, acente ortağı mı?</span></span></li>
+          <li><span class="n">A4</span><span>What has happened since the Meet Türkiye campaign and the 2025 joint marketing agreement? Is a campaign or budget planned for 2027?<span class="tr">Pilotu ve canlı yayını hangi bütçe finanse eder?</span></span></li>
+          <li><span class="n">A5</span><span>Which campaign windows matter most for Türkiye: Chinese New Year, May Day, summer, Golden Week? Where could a first pilot fit?<span class="tr">Çin Yeni Yılı 2027 = 6 Şubat; hazırlık süresi</span></span></li>
+        </ol>
+      </div>
+
+      <section>
+        <h3>B · Zaman kalırsa</h3>
+        <ol>
+          <li><span class="n">B1</span><span>Which Türkiye products sell best today, and at what price level?</span></li>
+          <li><span class="n">B2</span><span>Where do Chinese travellers struggle most in Türkiye: language, payments, transfers?</span></li>
+          <li><span class="n">B3</span><span>How do you run live commerce for destinations: in-house hosts, KOLs or partner studios? Who pays for production?</span></li>
+          <li><span class="n">B4</span><span>In other countries, do you work with one main ground partner, or several?<span class="tr">Münhasırlığı ne zaman açacağımız; bugün açmıyoruz</span></span></li>
+          <li><span class="n">B5</span><span>What would a first project need to show for your team to call it a success?</span></li>
+        </ol>
+      </section>
+
+      <section>
+        <h3>C · Kapanış</h3>
+        <ol>
+          <li><span class="n">C1</span><span>Who would be the right person for us to follow up with on the category side?</span></li>
+          <li><span class="n">C2</span><span>Would it help if we sent a short pilot proposal within a week?</span></li>
+          <li><span class="n">C3</span><span>Shall we set up a WeChat group with the people involved?</span></li>
+        </ol>
+      </section>
+
+      <p class="tips"><b>Hitap</b> "Ms Huang"; ilk adı o önerirse. <b>Saat</b> 10:00 İstanbul = 07:00 Londra; online ise WeChat ya da Zoom (Meet/WhatsApp Çin'den açılmaz). <b>Üslup</b> açık uçlu sor, sessizliği doldurma. "It is a bit difficult" = hayır; konuyu değiştir.</p>
+    </div>
+
+    <!-- RIGHT: fair floor -->
+    <div>
+      <div>
+        <h2>Fuar görüşmeleri · 3–5 Kasım</h2>
+        <p class="kicker">Her biri 5 Kasım'a bir kanıt taşır. Platform adı yok, "a Chinese travel platform pilot" de.</p>
+      </div>
+
+      <section>
+        <h3>Her görüşmede, ilk 5 dakika</h3>
+        <ul class="dot">
+          <li><span>Who is your ideal partner in Türkiye today, and what's missing?</span></li>
+          <li><span>How much of your business comes from China or Asia, and is it growing?</span></li>
+          <li><span>What would a first small pilot with us look like?</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Destinasyon kurumları · Bakanlık · TÜROB</h3>
+        <ul class="dot">
+          <li><span>What is the 2027 China promotion budget and calendar?</span></li>
+          <li><span>How do private companies apply for co-marketing: criteria and match rate?</span></li>
+          <li><span>Would you co-fund a live-commerce campaign with measurable sales in China?</span></li>
+          <li><span>Is there a list of China-ready hotels (Chinese menu, Alipay/UnionPay, staff)?</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Çin tarafı · CNTO pavyonu · Çinli acenteler</h3>
+        <ul class="dot">
+          <li><span>Do you hold an outbound licence, and do you run a store on Chinese travel platforms?</span></li>
+          <li><span>Would you sell Türkiye in your store with us as your ground operator (地接)?</span></li>
+          <li><span>Who is your ground partner in Türkiye today, and what would you change?</span></li>
+          <li><span>Typical group size, budget per person, top cities? Payment in RMB, USD or EUR?</span></li>
+          <li><span>What do Chinese guests complain about most in Türkiye?<span class="tr">Trip.com: yalnızca dinle, taahhüt verme</span></span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Oteller · Türkiye pavyonu</h3>
+        <ul class="dot">
+          <li><span>What share of your guests is Chinese, and through which channels?</span></li>
+          <li><span>Could you give us net rates, allotment and free sale? For which periods?</span></li>
+          <li><span>Would you join a Chinese platform pilot with a live-broadcast day and a special package?</span></li>
+          <li><span>May we film in Chinese on property? Chinese-speaking staff, or open to training?</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Bedbank · havayolu · deneyim (HBX, W2M, WebBeds, AJet, GYG)</h3>
+        <ul class="dot">
+          <li><span>Supplier onboarding: minimum volume? API, extranet or rate sheet?</span></li>
+          <li><span>Do you distribute to Chinese OTAs? Credit limit, payment terms, markup?</span></li>
+          <li><span>Could we work together on high-volume ground services in Cappadocia and Istanbul?</span></li>
+          <li><span>Who handles group fares, charters and domestic connections?</span></li>
+        </ul>
+      </section>
+
+      <p class="goal"><b>5 Kasım'a hedef:</b> 5+ otel niyeti, 1 lisanslı Çinli acente, destinasyon tarafından olumlu sinyal.</p>
+    </div>
+  </div>
+
+  <div class="keep">
+    <h3>Kendine sakla · hiçbir görüşmede açılmaz</h3>
+    <ul class="dot">
+      <li><span>5 Kasım görüşmesini kimseye söyleme; stantlar ve tanıtım kurumları dahil.</span></li>
+      <li><span>Komisyon oranı önerisi ve münhasırlık talebi yok.</span></li>
+      <li><span>Kurum adı verme: "local tourism authorities, under NDA".</span></li>
+      <li><span>Canlı yayın vakası: yayıncı adı yok, "the platform". Rakam yazılı paylaşılır.</span></li>
+      <li><span>Ünlü ve yapım ortağı adı yok (izin gelene kadar).</span></li>
+      <li><span>"Merchant of Record" ya da yasal kalkan iddiası yok.</span></li>
+    </ul>
+  </div>
+</div>
